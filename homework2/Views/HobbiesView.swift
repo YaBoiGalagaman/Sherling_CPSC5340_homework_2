@@ -23,3 +23,12 @@ struct HobbiesView: View {
         }
     }
 }
+
+
+
+#if canImport(SwiftUI)
+#Preview {
+    HobbiesView(searchText: .constant(""))
+        .environmentObject(FavoritesViewModel())
+}
+#endif

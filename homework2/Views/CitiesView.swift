@@ -24,7 +24,9 @@ struct CitiesView: View {
     }
 }
 
-//#Preview {
-//    CitiesView(searchText: .constant(""))
-//        .environmentObject(FavoritesViewModel())
-//}
+#if canImport(SwiftUI)
+#Preview {
+    CitiesView(searchText: .constant(""))
+        .environmentObject(FavoritesViewModel())
+}
+#endif

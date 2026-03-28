@@ -49,3 +49,12 @@ struct FavoritesView: View {
         }
     }
 }
+
+
+
+#if canImport(SwiftUI)
+#Preview {
+    FavoritesView()
+        .environmentObject(previewFavorites)
+}
+#endif

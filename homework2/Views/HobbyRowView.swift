@@ -32,6 +32,18 @@ struct HobbyRowView: View {
     }
 }
 
-//#Preview {
-//    HobbyRowView(hobby: HobbyModel(id: 1, hobbyName: "Hiking", hobbyIcon: "🥾"))
-//}
+#if canImport(SwiftUI)
+#Preview {
+    HobbyRowView(
+        hobby: HobbyModel(
+            id: 1,
+            hobbyName: "Hiking",
+            hobbyIcon: "🥾",
+            isFavorite: true
+        )
+    )
+    .environmentObject(FavoritesViewModel())
+    .previewLayout(.sizeThatFits)
+    .padding()
+}
+#endif

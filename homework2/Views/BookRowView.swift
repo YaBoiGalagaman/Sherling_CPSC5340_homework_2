@@ -28,3 +28,20 @@ struct BookRowView: View {
         .padding(.vertical, 4)
     }
 }
+
+
+#if canImport(SwiftUI)
+#Preview {
+    BookRowView(
+        book: BookModel(
+            id: 1,
+            bookTitle: "1984",
+            bookAuthor: "George Orwell",
+            isFavorite: true
+        )
+    )
+    .environmentObject(FavoritesViewModel())
+    .padding()
+    .previewLayout(.sizeThatFits)
+}
+#endif

@@ -42,8 +42,9 @@ struct ContentView: View {
     }
 }
 
-struct ContentView_Previews: PreviewProvider {
-    static var previews: some View {
-        ContentView()
-    }
+#if canImport(SwiftUI)
+#Preview {
+    ContentView()
+        .environmentObject(FavoritesViewModel())
 }
+#endif

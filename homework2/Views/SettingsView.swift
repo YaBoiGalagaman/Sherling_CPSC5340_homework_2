@@ -44,7 +44,9 @@ struct SettingsView: View {
     }
 }
 
-//#Preview {
-//    SettingsView()
-//        .environmentObject(FavoritesViewModel())
-//}
+#if canImport(SwiftUI)
+#Preview {
+    SettingsView()
+        .environmentObject(FavoritesViewModel())
+}
+#endif

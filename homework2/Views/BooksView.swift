@@ -23,3 +23,9 @@ struct BooksView: View {
         }
     }
 }
+
+
+#Preview {
+    BooksView(searchText: .constant(""))
+        .environmentObject(FavoritesViewModel())
+}

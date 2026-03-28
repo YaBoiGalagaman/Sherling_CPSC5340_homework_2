@@ -55,7 +55,9 @@ struct HomeView: View {
     
 }
 
-//#Preview {
-//    HomeView()
-//        .environmentObject(FavoritesViewModel())
-//}
+#if canImport(SwiftUI)
+#Preview {
+    HomeView()
+        .environmentObject(FavoritesViewModel())
+}
+#endif
